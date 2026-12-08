@@ -1,0 +1,13 @@
+sale_id,date,store,product,quantity,unit_price
+V01,2025-03-03,Downtown,Apple,4,0.75
+V02,2025-03-01,Station,Banana,6,0.5
+V03,2025-03-01,Downtown,Pear,3,1.25
+V04,2025-03-04,Station,Apple,5,0.75
+V05,2025-03-02,Downtown,Banana,8,0.5
+V06,2025-03-03,Station,Pear,2,1.25
+V07,2025-03-04,Downtown,Apple,7,0.75
+V08,2025-03-02,Station,Apple,3,0.75
+V09,2025-03-05,Downtown,Pear,6,1.25
+V10,2025-03-05,Station,Banana,4,0.5
+V11,2025-03-06,Downtown,Banana,5,0.5
+V12,2025-03-06,Station,Pear,8,1.25
