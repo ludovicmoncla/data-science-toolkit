@@ -11,7 +11,7 @@ Jupyter notebooks and resources for Python data science courses, from loading da
 | [`matplotlib/`](matplotlib/) | [Matplotlib basics](matplotlib/01-matplotlib-basics.ipynb) |
 | [`seaborn/`](seaborn/) | [Seaborn basics](seaborn/01-seaborn-basics.ipynb) |
 | [`data-preprocessing/`](data-preprocessing/) | [Clean tabular data with pandas](data-preprocessing/01-data-cleaning.ipynb) |
-| [`scikit-learn/`](scikit-learn/) | [Preprocessing](scikit-learn/01-preprocessing.ipynb) · [Regression](scikit-learn/02-regression.ipynb) · [Classification](scikit-learn/03-classification.ipynb) · [Grid search](scikit-learn/04-grid-search.ipynb) · [Neural networks](scikit-learn/05-neural-networks.ipynb) |
+| [`scikit-learn/`](scikit-learn/) | [Preprocessing](scikit-learn/01-preprocessing.ipynb) · [Regression](scikit-learn/02-regression.ipynb) · [Classification](scikit-learn/03-classification.ipynb) · [Grid search](scikit-learn/04-grid-search.ipynb) · [Neural networks](scikit-learn/05-neural-networks.ipynb) · [Model evaluation](scikit-learn/06-evaluation.ipynb) |
 | [`deep-learning/`](deep-learning/) | [Train an MLP with PyTorch](deep-learning/01-pytorch-mlp.ipynb) · [Classify images with a CNN](deep-learning/02-pytorch-cnn.ipynb) |
 | [`datasets/`](datasets/) | [Load a dataset from Hugging Face](datasets/01-hugging-face.ipynb) and convert it to a DataFrame |
 
